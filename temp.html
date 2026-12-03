@@ -1,0 +1,1119 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Life Protection</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- <link rel="manifest" href="site.webmanifest"> -->
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.png">
+    <!-- Place favicon.ico in the root directory -->
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/gijgo.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/slicknav.css">
+    <link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/donateForm.css">
+	<link rel="stylesheet" href="css/googleTran.css">
+	<link rel="stylesheet" href="css/globalHeader.css">
+    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
+	
+</head>
+
+<!-- Slide show css -->
+
+<style>
+/* --- Container --- */
+#ns-slideShowContainer {
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  padding: 20px 0;
+}
+
+/* --- Slideshow Grid --- */
+#ns-collageSlideshow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 250px);
+  gap: 10px;
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* --- Each Cell --- */
+.ns-cell {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Each Image --- */
+.ns-cell img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1);
+  transition: opacity 1.5s ease-in-out, transform 10s ease-in-out;
+  border-radius: 12px;
+}
+
+/* Active image */
+.ns-cell img.ns-active {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+/* --- Thumbnail Bar --- */
+#ns-thumbnailBar {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#ns-thumbnailBar img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  opacity: 0.6;
+  border-radius: 8px;
+  transition: opacity 0.3s, transform 0.3s;
+  border: 2px solid transparent;
+}
+
+#ns-thumbnailBar img.ns-thumbActive,
+#ns-thumbnailBar img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+  border-color: #FFD500;
+}
+
+  /* Unique large square static banner */
+  #myUniqueBannerID.my-unique-banner {
+    background-color: #007BFF;
+    color: white;
+    width: 300px;
+    height: 300px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 40px auto; /* center in page */
+    font-family: Arial, sans-serif;
+  }
+
+  #myUniqueBannerID.my-unique-banner img {
+    height: 60px;
+    margin-bottom: 20px;
+  }
+
+  #myUniqueBannerID.my-unique-banner h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  #myUniqueBannerID.my-unique-banner p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  #myUniqueBannerID.my-unique-banner .banner-button {
+    background-color: #FFD700;
+    color: #007BFF;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  #myUniqueBannerID.my-unique-banner .banner-button:hover {
+    background-color: #FFC107;
+  }
+</style>
+<body>
+    <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+<!-- header-start -->
+<header>
+  <div class="header-area ">
+    <div class="header-top_area" id="lp-topbar">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-xl-6 col-md-12 col-lg-8">
+            <div class="short_contact_list">
+              <ul>
+				<li class="lp-hide-mobile-text">
+				  <a href="#"><i class="fa fa-phone"></i> +1 (514) 794-0584</a>
+				</li>
+
+				<li class="lp-hide-mobile-text">
+				  <a href="#"><i class="fa fa-phone"></i> +1 (514) 927-7591</a>
+				</li>
+
+				<li class="lp-hide-mobile-text">
+				  <a href="mailto:info@lifeprotection-vie.ca"><i class="fa fa-envelope"></i> info@lifeprotection-vie.ca</a>
+				</li>
+
+                <!-- Desktop Google Translate lives here -->
+                <li id="gt-li"><div id="google_translate_element"></div></li>
+
+				<!-- MOBILE EN/FR TOGGLE + hidden Google Translate -->
+				<li id="gt-mobile-topbar-slot" style="display:none;">
+					<div id="lp-lang-toggle">
+						<span data-lang="en" class="active">EN</span>
+						<span data-lang="fr">FR</span>
+					</div>
+				</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-6 col-md-6 col-lg-4">
+            <div class="social_media_links d-none d-lg-flex align-items-center justify-content-end" style="gap:12px;">
+              <a href="#"><i class="fa fa-facebook"></i></a>
+              <a href="#"><i class="fa fa-pinterest-p"></i></a>
+              <a href="#"><i class="fa fa-linkedin"></i></a>
+              <a href="#"><i class="fa fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="sticky-header" class="main-header-area">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+
+          <!-- LEFT: Logo + Text -->
+          <div class="col-xl-3 col-lg-3">
+            <div class="logo" style="display:flex; align-items:center;">
+              <a href="index.html" style="display:flex; align-items:center; text-decoration:none; color:white;">
+                <img src="img/lifeProtectionLogo.jpg" alt="Life Protection Logo"
+                     style="width:130px; height:130px; border-radius:10px; margin-right:12px;">
+                <div style="display:flex; flex-direction:column; align-items:flex-start;">
+                  <span style="font-size:30px; font-weight:600; color:white; line-height:1;">Life Protection</span>
+                  <small style="font-size:13px; color:#f0f0f0; font-style:italic; margin-top:4px; letter-spacing:.5px;">Save a Life</small>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT: Main Menu -->
+          <div class="col-xl-9 col-lg-9">
+            <div class="main-menu">
+              <nav>
+                <ul id="navigation">
+
+                  <!-- Leave this empty for compatibility -->
+                  <li id="gt-mobile-nav"><div id="gt-nav-slot"></div></li>
+
+                  <li>
+                    <a href="#">Who we are <i class="ti-angle-down"></i></a>
+                    <ul class="submenu">
+                      <li><a href="MissionAndVision.html">Our Mission & Vision</a></li>
+                      <li><a href="Team.html">Team</a></li>
+                      <li><a href="Founder.html">Founder</a></li>
+                      <li><a href="ExpertAdvisory.html">Expert Advisory</a></li>
+                      <li><a href="AwardAndGlobalRecognition.html">Award & Global Recognition</a></li>
+                      <li><a href="Contact.html">Contact Us</a></li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <a href="#">Our Goals<i class="ti-angle-down"></i></a>
+                    <ul class="submenu">
+                      <li><a href="EducationForEveryChild.html">Education For Every Child</a></li>
+                      <li><a href="HelpingHomelessAndDisability.html">Helping Homeless & Disability</a></li>
+                      <li><a href="EmergencyDisaster.html">Emergency Disaster</a></li>
+                      <li><a href="ReligiousFreedom.html">Religious Freedom</a></li>
+                    </ul>
+                  </li>
+
+                  <li><a href="Publication.html">Publication</a></li>
+
+                  <li>
+                    <a href="#">News & Events <i class="ti-angle-down"></i></a>
+                    <ul class="submenu">
+                      <li><a href="EventsProjects.html">Events/Projects</a></li>
+                      <li><a href="NewsUpdates.html">News & Updates</a></li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <a href="#">Get Involved <i class="ti-angle-down"></i></a>
+                    <ul class="submenu">
+                      <li><a href="VolunteerOppertunites.html">Volunteer Opportunities</a></li>
+                      <li><a href="AffliateProjects.html">Affiliate Projects</a></li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <a href="#">Support <i class="ti-angle-down"></i></a>
+                    <ul class="submenu">
+                      <li><a href="Contact.html">Contact Support</a></li>
+                      <li><a href="SubmitAReport.html">Submit a Report</a></li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <a id="hrform-open-btn"
+                       style="background:white; color:#390408; padding:8px 16px; border-radius:6px; font-weight:600; text-decoration:none;">
+                      Donate
+                    </a>
+                  </li>
+
+                </ul>
+              </nav>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="mobile_menu d-block d-lg-none"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- header-end -->
+	<!-- donation pop up-->
+	
+	<!-- overlay -->
+	<div id="hrform-overlay" role="dialog" aria-modal="true" aria-labelledby="hrform-title">
+	  <div id="hrform-container">
+		<span id="hrform-close" title="Close">&times;</span>
+		<h1 id="hrform-title">Donate - Save a Child</h1>
+
+		<!-- progress -->
+		<div id="hrform-progress">
+		  <div id="hrform-progress-fill"></div>
+		  <div class="hrform-step active" id="step-donation">Donation</div>
+		  <div class="hrform-step" id="step-billing">Billing</div>
+		  <div class="hrform-step" id="step-confirm">Confirmation</div>
+		</div>
+
+		<form id="hrform-form" novalidate>
+		  <!-- STEP 1: Donation -->
+		  <section id="donation-step" class="hrform-step-section active" aria-hidden="false">
+			<div class="hrform-row">
+			  <div class="hrform-half">
+				<label for="don-name">Full Name *</label>
+				<input id="don-name" name="don-name" type="text" required />
+			  </div>
+			  <div class="hrform-half">
+				<label for="don-email">Email *</label>
+				<input id="don-email" name="don-email" type="email" required />
+			  </div>
+			</div>
+
+			<div class="hrform-row">
+			  <div class="hrform-half">
+				<label for="don-project">Project *</label>
+				<select id="don-project" name="don-project" required>
+				  <option value="" disabled selected>Select project</option>
+				  <option>Education for Every Child</option>
+				  <option>Care for the Homeless & Disabled </option>
+				  <option>Environmental Disaster</option>
+				  <option>Emergency Relief</option>
+				  <option>Religious Freedom</option>
+				</select>
+			  </div>
+			  <div class="hrform-half">
+				<label for="don-frequency">Frequency *</label>
+				<select id="don-frequency" name="don-frequency" required>
+				  <option value="" disabled selected>One-time / Monthly</option>
+				  <option value="one-time">One-time</option>
+				  <option value="monthly">Monthly</option>
+				</select>
+			  </div>
+			</div>
+
+			<div class="hrform-row">
+			  <div class="hrform-half">
+				<label for="don-amount">Amount *</label>
+				<input id="don-amount" name="don-amount" type="number" min="1" value="10" required />
+			  </div>
+			  <div class="hrform-half">
+				<label for="don-currency">Currency *</label>
+				<select id="don-currency" name="don-currency" required>
+				  <!-- Major world currencies + South Asian ones -->
+				  <option value="USD">USD — US Dollar</option>
+				  <option value="CAD">CAD — Canadian Dollar</option>
+				  <option value="MXN">MXN — Mexican Peso</option>
+				  <option value="EUR">EUR — Euro</option>
+				  <option value="GBP">GBP — British Pound</option>
+				  <option value="CHF">CHF — Swiss Franc</option>
+				  <option value="SEK">SEK — Swedish Krona</option>
+				  <option value="NOK">NOK — Norwegian Krone</option>
+				  <option value="DKK">DKK — Danish Krone</option>
+
+				  <option value="INR">INR — Indian Rupee</option>
+				  <option value="BDT">BDT — Bangladeshi Taka</option>
+				  <option value="PKR">PKR — Pakistani Rupee</option>
+				  <option value="NPR">NPR — Nepalese Rupee</option>
+				  <option value="LKR">LKR — Sri Lankan Rupee</option>
+				  <option value="BTN">BTN — Bhutanese Ngultrum</option>
+				  <option value="MVR">MVR — Maldivian Rufiyaa</option>
+				  <option value="AFN">AFN — Afghan Afghani</option>
+
+				  <option value="CNY">CNY — Chinese Yuan</option>
+				  <option value="JPY">JPY — Japanese Yen</option>
+				  <option value="SGD">SGD — Singapore Dollar</option>
+				  <option value="HKD">HKD — Hong Kong Dollar</option>
+				  <option value="MYR">MYR — Malaysian Ringgit</option>
+				  <option value="THB">THB — Thai Baht</option>
+				  <option value="KRW">KRW — South Korean Won</option>
+
+				  <option value="AED">AED — UAE Dirham</option>
+				  <option value="SAR">SAR — Saudi Riyal</option>
+				  <option value="QAR">QAR — Qatari Riyal</option>
+				  <option value="KWD">KWD — Kuwaiti Dinar</option>
+				  <option value="BHD">BHD — Bahraini Dinar</option>
+				  <option value="OMR">OMR — Omani Rial</option>
+				  <option value="ILS">ILS — Israeli Shekel</option>
+
+				  <option value="ZAR">ZAR — South African Rand</option>
+				  <option value="EGP">EGP — Egyptian Pound</option>
+				  <option value="NGN">NGN — Nigerian Naira</option>
+				  <option value="KES">KES — Kenyan Shilling</option>
+
+				  <option value="AUD">AUD — Australian Dollar</option>
+				  <option value="NZD">NZD — New Zealand Dollar</option>
+
+				  <option value="BRL">BRL — Brazilian Real</option>
+				  <option value="ARS">ARS — Argentine Peso</option>
+				  <option value="CLP">CLP — Chilean Peso</option>
+				  <option value="COP">COP — Colombian Peso</option>
+				</select>
+			  </div>
+			</div>
+
+			<label for="don-payment">Payment Method *</label>
+			<select id="don-payment" name="don-payment" required>
+			  <option value="" disabled selected>Select a method</option>
+			  <option value="card">Credit / Debit Card</option>
+			  <option value="wire-transfer">Bank Wire Transfer</option>
+			  <option value="paypal">PayPal</option>
+			</select>
+
+			<!-- Gift -->
+			<div id="gift-section">
+			  <label>Gift Option</label>
+			  <div id="gift-options-container">
+				<label class="gift-radio"><input type="radio" name="gift" id="gift-no" value="no" checked> No</label>
+				<label class="gift-radio"><input type="radio" name="gift" id="gift-yes" value="yes"> Yes</label>
+			  </div>
+
+			  <div id="gift-details" aria-hidden="true" style="margin-top:10px;display:none">
+				<label for="gift-name">Recipient Name *</label>
+				<input id="gift-name" type="text" />
+
+				<label for="gift-email">Recipient Email *</label>
+				<input id="gift-email" type="email" />
+
+				<label for="gift-message">Personal Message</label>
+				<textarea id="gift-message"></textarea>
+			  </div>
+			</div>
+
+			<label for="don-comment">Comment (optional)</label>
+			<textarea id="don-comment" name="don-comment" placeholder="Add a note about your donation"></textarea>
+
+			<button type="button" class="hrform-btn" id="btn-next">Next → Billing</button>
+		  </section>
+
+		  <!-- STEP 2: Billing -->
+		  <section id="billing-step" class="hrform-step-section" aria-hidden="true">
+			<p style="margin:6px 0 12px"><strong>Donation Total:</strong> <span id="billing-total">0</span> <span id="billing-currency">USD</span></p>
+
+			<label for="bill-name">Full Name *</label>
+			<input id="bill-name" type="text" required />
+
+			<label for="bill-address">Address *</label>
+			<input id="bill-address" type="text" required />
+
+			<label for="bill-city">City *</label>
+			<input id="bill-city" type="text" required />
+
+			<label for="bill-country">Country *</label>
+			<input id="bill-country" type="text" required />
+
+			<!-- Card -->
+			<div id="card-section" style="display:none">
+			  <div style="padding:12px;border-radius:10px;background:#fafafa;border:1px solid #eee;margin-bottom:12px">
+				<label for="card-name">Cardholder Name *</label>
+				<input id="card-name" type="text" />
+
+				<label for="card-number">Card Number *</label>
+				<div class="card-number-wrapper">
+				  <input id="card-number" type="text" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456" />
+				  <span id="card-type" style="position:absolute; right:12px; top:38px;font-weight:700;color:var(--accent)"></span>
+				</div>
+
+				<div class="hrform-row" style="margin-top:6px">
+				  <div class="hrform-half">
+					<label for="card-exp">Expiry (MM/YY) *</label>
+					<input id="card-exp" type="text" placeholder="MM/YY" maxlength="5" />
+				  </div>
+				  <div class="hrform-half">
+					<label for="card-cvv">CVV *</label>
+					<input id="card-cvv" type="text" maxlength="4" inputmode="numeric" />
+				  </div>
+				</div>
+			  </div>
+			</div>
+
+			<!-- Wire -->
+			<div id="wire-section" style="display:none">
+			  <div style="padding:12px;border-radius:10px;background:#fafafa;border:1px solid #eee;margin-bottom:12px">
+				<label for="wire-name">Account Holder Name *</label>
+				<input id="wire-name" type="text" />
+
+				<label for="wire-bank">Bank Name *</label>
+				<input id="wire-bank" type="text" />
+
+				<label for="wire-address">Bank Address *</label>
+				<input id="wire-address" type="text" />
+
+				<label for="wire-account">Account Number / IBAN *</label>
+				<input id="wire-account" type="text" />
+
+				<label for="wire-swift">SWIFT / BIC *</label>
+				<input id="wire-swift" type="text" />
+
+				<label for="wire-ref">Reference / Notes</label>
+				<input id="wire-ref" type="text" />
+			  </div>
+			</div>
+
+			<!-- PayPal container (always present to reserve space) -->
+			<div id="paypal-button-container" style="display:none;margin-bottom:10px"></div>
+
+			<!-- Buttons area -->
+			<div id="billing-actions" style="display:flex;gap:10px;align-items:stretch">
+			  <div style="flex:1"><button type="button" id="btn-submit" class="hrform-btn">Submit Donation</button></div>
+			  <div style="flex:1"><button type="button" id="btn-back" class="hrform-btn secondary">← Back</button></div>
+			</div>
+		  </section>
+
+		  <!-- STEP 3: Confirmation -->
+		  <section id="confirm-step" class="hrform-step-section" aria-hidden="true">
+			<div id="receipt" style="padding:12px;border-radius:10px;border:1px solid #eee;background:#faf9f9"></div>
+			<div style="margin-top:14px">
+			  <button type="button" id="btn-close-final" class="hrform-btn">Close</button>
+			</div>
+		  </section>
+
+		</form>
+	  </div>
+	</div>
+	
+	
+	<!-- donation pop-up end-->
+
+    <!-- bradcam_area_start  -->
+    <div class="bradcam_area breadcam_bg overlay d-flex align-items-center justify-content-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="bradcam_text text-center">
+                        <h3>News & Updates</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- bradcam_area_end  -->
+	
+	
+	    <!-- news__area_start  -->
+    <div class="news__area section_padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section_title text-center mb-55">
+                        <h3><span>Latest actions of our orginization</span></h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="news_active owl-carousel">
+                        <div class="single__blog d-flex align-items-center">
+                            <div class="thum">
+                                <img src="img/USDIRMeeting.jpg" style="width: 264px;height:352px;"  alt="">
+                            </div>
+                            <div class="newsinfo">
+                                <span>July 18, 2019</span>
+                                <a href="AwardAndGlobalRecognition.html">
+                                    <h3>USIDHR Headquaters Meeting 2025</h3>
+                                </a>
+                                <p>Our Director Recieved awards during Annual USIDHR meeting in Washintion</p>
+									<a class="read_more" href="AwardAndGlobalRecognition.html">Read More</a>
+                            </div>
+                        </div>
+                        <div class="single__blog d-flex align-items-center">
+                            <div class="thum">
+                                <img src="img/ProjectPics/IMG_0293.jpg" style="width: 264px;height:352px;" alt="">
+                            </div>
+                            <div class="newsinfo">
+                                <span>October 19, 2025</span>
+                                <a href="AwardAndGlobalRecognition.html">
+                                    <h3>Women Adolescent Group Meeting with Colloraation with Nice Foundation</h3>
+                                </a>
+                                <p>Our Presdisent Rashid Khan held an meeting with Nice Foundation in Bangladesh </p>
+                                <a class="read_more" href="AwardAndGlobalRecognition.html">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+					
+					
+
+                </div>
+            </div>
+        </div>
+    </div>
+	
+	
+
+    <!-- reson_area_start  
+    <div class="reson_area section_padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section_title text-center mb-55">
+                        <h3><span>Reason of Helping</span></h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_reson">
+                        <div class="thum">
+                            <div class="thum_1">
+                                <img src="img/help/1.png" alt="">
+                            </div>
+                        </div>
+                        <div class="help_content">
+                            <h4>Collecting Fund</h4>
+                            <p>Lorem ipsum, or lipsum as it is 
+                                sometimes known, is dummy 
+                                text used in laying out print.</p>
+                            <a href="#" class="read_more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_reson">
+                        <div class="thum">
+                            <div class="thum_1">
+                                <img src="img/help/2.png" alt="">
+                            </div>
+                        </div>
+                        <div class="help_content">
+                            <h4>Collecting Fund</h4>
+                            <p>Lorem ipsum, or lipsum as it is 
+                                sometimes known, is dummy 
+                                text used in laying out print.</p>
+                            <a href="#" class="read_more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_reson">
+                        <div class="thum">
+                            <div class="thum_1">
+                                <img src="img/help/3.png" alt="">
+                            </div>
+                        </div>
+                        <div class="help_content">
+                            <h4>Collecting Fund</h4>
+                            <p>Lorem ipsum, or lipsum as it is 
+                                sometimes known, is dummy 
+                                text used in laying out print.</p>
+                            <a href="#" class="read_more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    reson_area_end  -->
+
+	
+	    <!-- popular_causes_area_start  -->
+    <div class="popular_causes_area section_padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section_title text-center mb-55">
+                        <h3><span>Popular Causes From Amnesty Internaitonl</span></h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="causes_active owl-carousel">
+                        <div class="single_cause">
+                            <div class="thumb">
+                                <img src="canadaIndiansDance.jpg" alt="">
+                            </div>
+                            <div class="causes_content">
+                                <h4>Declaration of Rights for Indigenous Peoples of Canada</h4>
+                                <p>Learn how generationl injustice have denied Indigenous Peoples of Canada their rights</p>
+                                <a class="read_more" href="https://amnesty.ca/what-we-do/indigenous-peoples-canada/" target="blank">Read More</a>
+                            </div>
+                        </div>
+                        <div class="single_cause">
+                            <div class="thumb">
+                                <img src="img/causes/2.png" alt="">
+                            </div>
+                            <div class="causes_content">
+        
+                                <div class="balance d-flex justify-content-between align-items-center">
+                                    <span>Date: November 5, 2025 </span>
+									 <span>Location: Sudan </span>
+                                </div>
+                                <h4>Protection for Kordofan people from RSF </h4>
+                                <p>Drone attacks caused aroud 40 deaths in War torn Sudan</p>
+                                <a class="read_more" href="https://amnesty.ca/human-rights-news/sudan-protect-civilians-escalating-rsf-attacks-kordofan/" target="blank">Read More</a>
+                            </div>
+                        </div>
+                        <div class="single_cause">
+                            <div class="thumb">
+                                <img src="shipSink.jpg" alt="">
+                            </div>
+                            <div class="causes_content">
+                                <div class="balance d-flex justify-content-between align-items-center">
+                                    <span>Date: November 10, 2025 </span>
+									 <span>Location:Myanmar </span>
+                                </div>
+                                <h4>Boat filled with Rohingya refugees sinks</h4>
+                                <p>Tradegy struck while many were escaping severe hardships, including food shortages, forced labour, and arbitrary detention amid ongoing conflict in Rakhine State</p>
+                                <a class="read_more" href="https://amnesty.ca/human-rights-news/malaysia-migrant-boat-tragedy-highlights-worsening-plight-of-rohingya/">Read More</a>
+                            </div>
+                        </div>
+                        <div class="single_cause">
+                            <div class="thumb">
+                                <img src="shipSink.jpg" alt="">
+                            </div>
+                            <div class="causes_content">
+                                <h4>Boat filled with Rohingya refugees sinks</h4>
+                                <p> Tradegy struck while many were escaping severe hardships, including food shortages, forced labour, and arbitrary detention amid ongoing conflict in Rakhine State.</p>
+                                <a class="read_more" href="https://amnesty.ca/human-rights-news/malaysia-migrant-boat-tragedy-highlights-worsening-plight-of-rohingya/" target="blank">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- popular_causes_area_end  -->
+
+	<!--
+
+    <div data-scroll-index='1' class="make_donation_area section_padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section_title text-center mb-55">
+                        <h3><span>Make a Donation</span></h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form action="#" class="donation_form">
+                        <div class="row align-items-center">
+                            <div class="col-md-4">
+                                <div class="single_amount">
+                                    <div class="input_field">
+                                        <div class="input-group">
+                                            <div class="input-group-prepend">
+                                              <span class="input-group-text" id="basic-addon1">$</span>
+                                            </div>
+                                            <input type="text" class="form-control" placeholder="40,200" aria-label="Username" aria-describedby="basic-addon1">
+                                          </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="single_amount">
+                                   <div class="fixed_donat d-flex align-items-center justify-content-between">
+                                       <div class="select_prise">
+                                           <h4>Select Amount:</h4>
+                                       </div>
+                                        <div class="single_doonate"> 
+                                            <input type="radio" id="blns_1" name="radio-group" checked>
+                                            <label for="blns_1">10</label>
+                                        </div>
+                                        <div class="single_doonate"> 
+                                            <input type="radio" id="blns_2" name="radio-group" checked>
+                                            <label for="blns_2">30</label>
+                                        </div>
+                                        <div class="single_doonate"> 
+                                            <input type="radio" id="Other" name="radio-group" checked>
+                                            <label for="Other">Other</label>
+                                        </div>
+                                   </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="donate_now_btn text-center">
+                        <a href="#" class="boxed-btn4">Donate Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+	-->
+
+
+
+
+ <!-- footer_start  -->
+  <footer class="footer">
+    <div class="footer_top">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-4 col-md-6 col-lg-4 ">
+            <div class="footer_widget">
+              <div class="footer_logo">
+                <a href="#"></a>
+              </div>
+              <div class="socail_links">
+                <ul>
+                  <li><a href="#"><i class="ti-facebook"></i></a></li>
+                  <li><a href="#"><i class="ti-twitter-alt"></i></a></li>
+                  <li><a href="#"><i class="fa fa-dribbble"></i></a></li>
+                  <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-md-6 col-lg-3" id="footer-contacts-col" style="margin-left:auto; text-align:right;">
+            <div class="footer_widget" style="text-align:right;">
+              <h3 class="footer_title" style="text-align:right;">Contacts</h3>
+              <div class="contacts" style="text-align:right;">
+                <p style="margin-left:auto; text-align:right;">
+                  +1 (514) 794-0584 <br>
+                  +1 (514) 927-7591 <br>
+                  <a href="mailto:info@lifeprotection-vie.ca">info@lifeprotection-vie.ca</a> <br>
+                  752 Rue Jean-Talon West, Montréal, QC H3N 1S2
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top News removed by you; keeping commented-out block omitted -->
+        </div>
+      </div>
+    </div>
+    <div class="copy-right_text">
+      <div class="container">
+        <div class="row">
+          <div class="bordered_1px "></div>
+          <div class="col-xl-12">
+            <div class="copy_right text-center">
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+              <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+              All rights reserved</p>
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- footer_end  -->
+
+    <!-- link that opens popup -->
+
+    <!-- JS here -->
+    <script src="js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/ajax-form.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/imagesloaded.pkgd.min.js"></script>
+    <script src="js/scrollIt.js"></script>
+    <script src="js/jquery.scrollUp.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/nice-select.min.js"></script>
+    <script src="js/jquery.slicknav.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/gijgo.min.js"></script>
+	<script src="js/multiPanelSS.js"></script>
+    <!--contact js-->
+    <script src="js/contact.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+    <script src="js/jquery.form.js"></script>
+    <script src="js/jquery.validate.min.js"></script>
+    <script src="js/mail-script.js"></script>
+
+
+    	<!-- PayPal SDK -->
+	<script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID&currency=USD"></script>
+    <script src="js/donateForm.js"></script>	
+	<script src="js/multiSlideShow.js"></script>
+
+    <script src="js/main.js"></script>
+    
+    
+     <!--  traslate JS here -->
+     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+     
+  <!-- Move Google Translate between desktop topbar and mobile nav -->
+     <script type="text/javascript">
+  (function () {
+    var MOBILE_MAX = 1299.98; // match CSS
+    var inMobile = null;
+
+    function isMobileWidth() {
+      return window.innerWidth <= MOBILE_MAX;
+    }
+
+    function moveHost() {
+      var host = document.getElementById('google_translate_element');
+      var topbarLI = document.getElementById('gt-li');       // desktop container (LI)
+      var navSlot  = document.getElementById('gt-nav-slot'); // mobile container
+      if (!host || (!topbarLI && !navSlot)) return;
+
+      var shouldMobile = isMobileWidth();
+      if (inMobile === shouldMobile) return;
+
+      if (shouldMobile && navSlot) {
+        navSlot.appendChild(host);
+        inMobile = true;
+      } else if (!shouldMobile && topbarLI) {
+        topbarLI.appendChild(host);
+        inMobile = false;
+      }
+    }
+
+    // Google callback renders then we place it correctly
+    window.googleTranslateElementInit = function () {
+      try {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'en,fr',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          autoDisplay: false
+        }, 'google_translate_element');
+      } catch (e) { console.error('[GT] init error:', e); }
+      moveHost();
+    };
+
+    // Before Google loads, ensure the host is somewhere (desktop by default)
+    document.addEventListener('DOMContentLoaded', function(){
+      var host = document.getElementById('google_translate_element');
+      var topbarLI = document.getElementById('gt-li');
+      if (host && topbarLI && !host.parentElement) {
+        topbarLI.appendChild(host);
+      }
+      moveHost();
+    });
+
+    var t;
+    window.addEventListener('resize', function(){
+      clearTimeout(t); t = setTimeout(moveHost, 120);
+    });
+    window.addEventListener('orientationchange', moveHost);
+  })();
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+    <!-- Simple Google Translate init (no moving between desktop/mobile) -->
+  <script>
+  function googleTranslateElementInit() {
+    try {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,fr',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    } catch (e) {
+      console.error('[GT] init error:', e);
+    }
+  }
+  </script>
+
+  <script>
+  // === Fix Google Translate French text for "Life Protection" ===
+  (function(){
+    function fixFrenchText() {
+      // Only run when translation frame is active
+      const currentLang = document.querySelector('html').getAttribute('lang');
+      if (!currentLang) return;
+
+      // For Google Translate frames, it uses special markup, so we scan visible text
+      if (currentLang.toLowerCase().startsWith('fr')) {
+        // Replace all occurrences of "Protection de la vie" (case-insensitive) with "Protection vie"
+        document.querySelectorAll('*').forEach(el => {
+          if (el.childNodes && el.childNodes.length) {
+            el.childNodes.forEach(node => {
+              if (node.nodeType === 3 && node.textContent.match(/Protection de la vie/i)) {
+                node.textContent = node.textContent.replace(/Protection de la vie/gi, 'Protection vie');
+              }
+            });
+          }
+        });
+      }
+    }
+
+    // Observe DOM changes (Google Translate injects changes dynamically)
+    const observer = new MutationObserver(() => fixFrenchText());
+    observer.observe(document.body, { childList: true, subtree: true });
+
+    // Run once on load
+    document.addEventListener('DOMContentLoaded', fixFrenchText);
+  })();
+  </script>
+
+  <!-- EN / FR mobile toggle using Google Translate cookie -->
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+    function setLanguage(lang) {
+      // Google Translate cookie format
+      var langPair = lang === "fr" ? "/en/fr" : "/en/en";
+
+      // Write cookie for current path and domain
+      document.cookie = "googtrans=" + langPair + ";path=/";
+      document.cookie = "googtrans=" + langPair + ";domain=" + window.location.hostname + ";path=/";
+
+      // Update toggle UI (EN / FR)
+      document.querySelectorAll("#lp-lang-toggle span").forEach(function (s) {
+        s.classList.toggle("active", s.dataset.lang === lang);
+      });
+
+      // Reload so Google Translate picks up the new cookie
+      window.location.reload();
+    }
+
+    // On load, sync toggle with existing cookie (if any)
+    var match = document.cookie.match(/googtrans=([^;]+)/);
+    if (match) {
+      var pair = match[1]; // e.g. "/en/fr"
+      var isFrench = pair.indexOf("/fr") !== -1;
+      document.querySelectorAll("#lp-lang-toggle span").forEach(function (s) {
+        s.classList.toggle("active", s.dataset.lang === (isFrench ? "fr" : "en"));
+      });
+    }
+
+    // Attach click listeners to EN / FR
+    document.addEventListener("click", function (e) {
+      if (e.target.matches("#lp-lang-toggle span")) {
+        setLanguage(e.target.dataset.lang);
+      }
+    });
+  });
+  </script>
+
+  <!-- Google Translate script AFTER callback defined -->
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  
+  <!-- Site JS -->
+  <script src="js/main.js"></script>
+  
+  <!-- Fix Donate popup for mobile (SlickNav) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var desktopBtn = document.getElementById('hrform-open-btn');
+      if (!desktopBtn) return;
+
+      function wireMobileDonate() {
+        // Look for the cloned Donate link inside SlickNav
+        var mobileLinks = document.querySelectorAll('.slicknav_nav a');
+        if (!mobileLinks.length) return;
+
+        mobileLinks.forEach(function (link) {
+          if (link.dataset.donateBound === '1') return; // already wired
+
+          if (link.textContent.trim().toLowerCase() === 'donate') {
+            link.id = 'hrform-open-btn-mobile';       // use ID as requested
+            link.dataset.donateBound = '1';
+
+            link.addEventListener('click', function (e) {
+              e.preventDefault();
+              // Trigger the original desktop Donate button
+              desktopBtn.click();
+            });
+          }
+        });
+      }
+
+      // Run once after DOM ready
+      wireMobileDonate();
+
+      // Run again shortly after in case SlickNav initializes a bit later
+      setTimeout(wireMobileDonate, 500);
+      setTimeout(wireMobileDonate, 1500);
+    });
+</script>
+  <script>
+document.addEventListener('DOMContentLoaded', function () {
+  var overlay = document.getElementById('hrform-overlay');
+  if (!overlay) return;
+
+  // BLOCK any outside-click close for this overlay
+  document.addEventListener('click', function (e) {
+    // If the user clicked directly on the dimmed background
+    if (e.target === overlay) {
+      // Stop ALL other click handlers (including ones in main.js / plugins.js)
+      e.stopImmediatePropagation();
+      e.stopPropagation();
+      e.preventDefault();
+      // Do NOT close the popup here
+    }
+  }, true); // capture phase so we intercept before other listeners
+});
+</script>
+</body>
+
+</html>
